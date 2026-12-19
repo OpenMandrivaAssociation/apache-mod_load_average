@@ -6,7 +6,7 @@
 Summary:	DSO module for the apache web server
 Name:		apache-%{mod_name}
 Version:	0.1.0
-Release:	16
+Release:	17
 Group:		System/Servers
 License:	Apache License
 URL:		https://svn.force-elite.com/mod_load_average/trunk/src/
